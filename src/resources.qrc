@@ -1,0 +1,7 @@
+<!DOCTYPE RCC><RCC version="1.0">
+<qresource prefix="/assets/">
+  <file>website/index.html</file>
+  <file>website/main.js</file>
+  <file>website/styles.css</file>
+</qresource>
+</RCC>

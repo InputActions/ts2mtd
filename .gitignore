@@ -1,0 +1,6 @@
+result*
+.idea
+.cache
+cmake-build-*
+build
+Testing
