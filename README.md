@@ -19,5 +19,5 @@ Run ``ts2mtd --help`` for help.
 
 The tool must have access to ``/dev/uinput``, it can be run as root.
 
-1. Run ts2mtd, example: ``ts2mtd -m touchpad -w 164 -h 76.5 --http-port 1701 --ws-port 1702``
+1. Run ts2mtd, example: ``ts2mtd -m touchpad -w 164 -h 76.5 --http-port 1701 --websocket-port 1702``
 2. Open ``http://[server ip]:[port]`` on another device, refresh if orientation is changed or connection is lost
